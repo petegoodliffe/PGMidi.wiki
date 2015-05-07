@@ -23,9 +23,9 @@ the other fixed LinkTexts come as 'footnotes' '' '➜°','%20¹','%20²','%20³'
 
 Here the 
 
-* * MainPrefix * is '' ['https://github.com/petegoodliffe/PGMidi/wiki/' '' pointing to WikiPages in the current PGMidiWiki, whereas the 
+* '''MainPrefix''' is '' ['https://github.com/petegoodliffe/PGMidi/wiki/' '' pointing to WikiPages in the current PGMidiWiki, whereas the 
 
-* * SecondLink *, with the LinkText '➜°' points to a respective GoogleSearch, allowing access to the highest ranked Google Research Results, 
+* '''SecondLink''', with the LinkText '➜°' points to a respective GoogleSearch, allowing access to the highest ranked Google Research Results, 
 
 ** producing synergies via AccidentalCollaboration. ( ProgrammingByGoogle ( :-) ))
 ** showing especially how the current wiki page is seen by Google.

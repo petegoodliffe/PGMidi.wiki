@@ -1,0 +1,5 @@
+aPG 
+
+is the name for a BookMarklet, first sketched in the [[SandBox]] and factored out to this page.
+
+Code (in pretty print, when looked up in WikiEditMode: 

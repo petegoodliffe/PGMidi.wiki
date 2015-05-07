@@ -2,6 +2,15 @@ aPG
 
 is the name for a BookMarklet, first sketched in the [[SandBox]] and factored out to this page.
 
+'''What it does:'''
+...
+
+'''How to use it:'''
+...
+
+'''aPGJavaScriptCode'''
+...
+
 <tt> (in pretty print, when looked up in WikiEditMode): 
 
 function aPG(){

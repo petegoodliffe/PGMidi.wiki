@@ -5,10 +5,16 @@ is the name for a BookMarklet, first sketched in the [[SandBox]] and factored ou
 == What it does ==
 
 It enriches plain text, containing CamelCaseWords with Hyperlinks. 
-( in this wiki or elsewhere in the Web [ e.g. text documents, comments in online communities ] )  
 
+Generally it does this not only in this wiki but also elsewhere in the Web, e.g. text documents, comments in online communities, snapshots in EtherPads, and on every plain text, which is offered with in the ubiquitous DOM representation.  
+
+In the preconfigured configuration each CamelCaseWord becomes a DuoLink, where the main part shows to a (potential) wikiPage and the
+second part to a Google Search Link. 
+Depending on the configuration of its WikiMap, each CamelCaseWord can produce up to
 == How to use it ==
-1. Drag and drop this bookmarklet from the following 
+
+1. Drag and drop this bookmarklet from my aPGDemoPage into the address bar of you browser ( Chrome, Firefox, Safari, .. ) 
+2. 
 
 == aPGJavaScriptCode ==
 ...

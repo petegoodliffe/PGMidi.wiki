@@ -2,7 +2,7 @@ aPG
 
 is the name for a BookMarklet, first sketched in the [[SandBox]] and factored out to this page.
 
-<code> (in pretty print, when looked up in WikiEditMode): 
+<tt> (in pretty print, when looked up in WikiEditMode): 
 
 function aPG(){
   var WikiMap=['https://github.com/petegoodliffe/PGMidi/wiki/','http://google.com/search?q='],i,j,k,len,llen,link,linkpatt,linkText,linkTextArray=[],msg,myArray,node,txt,href,a,reg,span,lastLastIndex,textNodeXpath,textNodes;
@@ -53,4 +53,4 @@ textNodes=document.evaluate(textNodeXpath,document,null,XPathResult.UNORDERED_NO
 }
 aPG();
 
-</code>
+</tt>

@@ -23,18 +23,22 @@ the other fixed LinkTexts come as 'footnotes' '' '➜°','%20¹','%20²','%20³'
 
 Here the 
 
-* '''MainPrefix''' is '' ['https://github.com/petegoodliffe/PGMidi/wiki/' '' pointing to WikiPages in the current PGMidiWiki, whereas the 
+* '''MainPrefix''' is '' 'https://github.com/petegoodliffe/PGMidi/wiki/' '' pointing to CamelCaseTitledWikiPage s in the current PGMidiWiki, whereas the 
 
-* '''SecondLink''', with the LinkText '➜°' points to a respective GoogleSearch, allowing access to the highest ranked Google Research Results, 
+* '''SecondPrefix''' is 'http://google.com/search?q=', with the LinkText '➜°' pointing to a respective GoogleSearch, allowing access to the highest ranked Google Research Results, 
 
 ** producing synergies via AccidentalCollaboration. ( ProgrammingByGoogle ( :-) ))
-** showing especially how the current wiki page is seen by Google.
+** showing especially how the current wiki page and its context (documentation, examples, contributions, discussions) is seen by Google.
 ** ..
  
 == How to use it ==
 
 1. Drag and drop this bookmarklet from my aPGDemoPage into the address bar of you browser ( Chrome, Firefox, Safari, .. ) 
-2. 
+
+2. Click the bookmarklet aPG and the current plain text view in your browser is transformed into a comfortable hypertext view (provided that there are (lower-) CamelCase words [ in CodeSnippets or comments ] )  
+
+3. Refresh the page and you get the original view. 
+
 
 == aPGJavaScriptCode ==
 ...

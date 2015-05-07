@@ -8,9 +8,30 @@ It enriches plain text, containing CamelCaseWords with Hyperlinks.
 
 Generally it does this not only in this wiki but also elsewhere in the Web, e.g. text documents, comments in online communities, snapshots in EtherPads, and on every plain text, which is offered with in the ubiquitous DOM representation.  
 
-In the preconfigured configuration each CamelCaseWord becomes a DuoLink, where the main part shows to a (potential) wikiPage and the
-second part to a Google Search Link. 
-Depending on the configuration of its WikiMap, each CamelCaseWord can produce up to
+In the preconfigured configuration each CamelCaseWord becomes a DuoLink, where the main part shows to a (potential) wikiPage (or wikiLikePage) and the second part to a Google Search Link. 
+Depending on the configuration of its WikiMap, each CamelCaseWord can produce up to five
+links, marked as follows: 
+
+''linkTextArray=[link,'➜°','%20¹','%20²','%20³']'';
+
+The variable ''link'' contains the respective CamelCaseWord, whereas 
+the other fixed LinkTexts come as 'footnotes' '' '➜°','%20¹','%20²','%20³' '' which point to user configurable links, defined in the variable
+
+''WikiMap''. Our preconfigured WikiMap comes as 
+
+''var WikiMap=['https://github.com/petegoodliffe/PGMidi/wiki/','http://google.com/search?q=']''.
+
+Here the 
+
+* MainPrefix * is '' ['https://github.com/petegoodliffe/PGMidi/wiki/' '' pointing to WikiPages
+in the current PGMidiWiki, whereas the 
+
+* SecondLink *, with the LinkText '➜°' points to a respective GoogleSearch, allowing access to the highest ranked Google Research Results, 
+
+** producing synergies via AccidentalCollaboration. ( ProgrammingByGoogle ( :-) ))
+** showing especially how the current wiki page is seen by Google.
+** ..
+ 
 == How to use it ==
 
 1. Drag and drop this bookmarklet from my aPGDemoPage into the address bar of you browser ( Chrome, Firefox, Safari, .. ) 

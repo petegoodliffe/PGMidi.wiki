@@ -3,10 +3,12 @@
 is the name for a BookMarklet, first sketched in the [[SandBox]] and factored out to this page.
 
 == What it does ==
-Enriches each CamelCaseWord in a plain text ( in this wiki or elsewhere in the Web [ e.g. text documents, comments in online communities ] )  
+
+It enriches plain text, containing CamelCaseWords with Hyperlinks. 
+( in this wiki or elsewhere in the Web [ e.g. text documents, comments in online communities ] )  
 
 == How to use it ==
-...
+1. Drag and drop this bookmarklet from the following 
 
 == aPGJavaScriptCode ==
 ...

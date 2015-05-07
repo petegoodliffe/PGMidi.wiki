@@ -1,14 +1,14 @@
-aPG 
+= aPG =
 
 is the name for a BookMarklet, first sketched in the [[SandBox]] and factored out to this page.
 
-'''What it does:'''
+== What it does ==
+Enriches each CamelCaseWord in a plain text ( in this wiki or elsewhere in the Web [ e.g. text documents, comments in online communities ]  
+
+== How to use it ==
 ...
 
-'''How to use it:'''
-...
-
-'''aPGJavaScriptCode'''
+== aPGJavaScriptCode ==
 ...
 
 <tt> (in pretty print, when looked up in WikiEditMode): 

@@ -15,7 +15,8 @@ Reasons for donating and supplying such a bookmarklet:
 * Thank you to the helpful work of PGMidi
 * More synergies for easier connecting the multiple contributions internally and webwide that refer to PGMidi   
 
-Here is the BookMarklet, called aPG: ( later we will factoring it out and give usecases )
+Here is the BookMarklet, called aPG: ( pretty printed in EditMode, later we will factoring it out and give usecases )
+
 
 function aPG(){
   var WikiMap=['https://github.com/petegoodliffe/PGMidi/wiki/','http://google.com/search?q='],i,j,k,len,llen,link,linkpatt,linkText,linkTextArray=[],msg,myArray,node,txt,href,a,reg,span,lastLastIndex,textNodeXpath,textNodes;

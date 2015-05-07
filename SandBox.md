@@ -17,7 +17,9 @@ Reasons for donating and supplying such a bookmarklet:
 
 Here is the BookMarklet aPG which we factor out to a new page, for 
 
-* further expanding the capabilities of this GitHubWiki and 
+* further testing and expanding the capabilities of this GitHubWiki plus
+* demonstrating its usefulness for digesting and exploring PGMidi
+ 
 <nowiki>
 function aPG(){
   var WikiMap=['https://github.com/petegoodliffe/PGMidi/wiki/','http://google.com/search?q='],i,j,k,len,llen,link,linkpatt,linkText,linkTextArray=[],msg,myArray,node,txt,href,a,reg,span,lastLastIndex,textNodeXpath,textNodes;

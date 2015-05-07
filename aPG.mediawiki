@@ -17,7 +17,7 @@ links, marked as follows:
 The variable ''link'' contains the respective CamelCaseWord, whereas 
 the other fixed LinkTexts come as 'footnotes' '' '➜°','%20¹','%20²','%20³' '' which point to user configurable links, defined in the variable
 
-''WikiMap''. Our preconfigured WikiMap comes as 
+''WikiMap'', preconfigured as 
 
 ''var WikiMap=['https://github.com/petegoodliffe/PGMidi/wiki/','http://google.com/search?q=']''.
 

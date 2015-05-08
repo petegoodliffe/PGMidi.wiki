@@ -6,7 +6,7 @@ FridemarPache ( UserHomepage: call him fridemar or fp for short )
 
  * support for assembling, extending, refining the ( often webwide spattered comments and ) contributions to PGMidi
 
- * helper place, especially for all those many newcomers to ObjectiveC and the SwiftLanguage (like himself, for whom it appears to be a daunting task to even pose the "right questions")
+ * helper place, especially for all those many newcomers to ObjectiveC and the SwiftLanguage (like himself, for whom it appears to be a daunting task to even pose the "right questions" within PGMidi and its context)
 
 All the best to
 all of us

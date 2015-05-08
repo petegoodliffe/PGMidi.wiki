@@ -11,7 +11,7 @@ Generally it does this not only in this wiki but also elsewhere in the Web, e.g.
 In the '''preconfigured configuration''' each CamelCaseWord becomes a DuoLink, where 
 
 * the main part points to a (potential) wikiPage in PGMidiWiki titled with this camel case and 
-* the second part points to a Google Search to the same title.
+* the second part points to a Google Search to the same title (and its word components).
 
 E.g. the current CamelCase page titles in this wiki are currently SandBox and aPG and can be duo-linked 
 automatically internally and externally.

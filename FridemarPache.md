@@ -1,8 +1,8 @@
-FridemarPache ( call him fridemar or fp for short )
+FridemarPache ( UserHomepage: call him fridemar or fp for short )
 
 * initiated this wiki, named PGMidiWiki as a
 
- * thank you to '''Pete Goodliffe''' for his generous PGMidi contribution to the community
+ * thank you to *Pete Goodliffe* for his generous PGMidi contribution to the community
 
  * support for assembling the ( often webwide spattered comments and ) contributions to PGMidi
 

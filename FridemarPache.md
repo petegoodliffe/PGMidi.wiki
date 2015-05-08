@@ -13,3 +13,5 @@ all of us
 
 -- Fridemar
 
+ToDo:
+* create the aPGDemoPage from where you can test and grab the AutoLinkBookMarklet, named aPG

@@ -8,10 +8,16 @@ It enriches plain text, containing CamelCaseWords with Hyperlinks.
 
 Generally it does this not only in this wiki but also elsewhere in the Web, e.g. text documents, comments in online communities, snapshots in EtherPads, and on every plain text, which is offered within the ubiquitous DOM representation of the local Browser.  
 
-In the '''preconfigured configuration''' each CamelCaseWord becomes a DuoLink, where the main part points to a (potential) wikiPage in PGMidiWiki titled with this camel case and the second part to a Google Search to the same title.
- 
+In the '''preconfigured configuration''' each CamelCaseWord becomes a DuoLink, where 
+
+* the main part points to a (potential) wikiPage in PGMidiWiki titled with this camel case and 
+* the second part points to a Google Search to the same title.
+
+E.g. the current CamelCase page titles in this wiki are currently SandBox and aPG and can be duo-linked 
+automatically internally and externally.
+
 Depending on the configuration of its WikiMap, each CamelCaseWord can produce up to five
-links, marked as follows: 
+links (as monoLink, duoLink, tripleLink, quadrupleLink, quintupleLink)  marked as follows: 
 
 ''linkTextArray=[link,'➜°','%20¹','%20²','%20³']'';
 

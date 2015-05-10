@@ -40,7 +40,7 @@ Here the
  
 == How to use it ==
 
-1. Drag and drop this bookmarklet from my aPGDemoPage into the address bar of you browser ( Chrome, Firefox, Safari, .. ) 
+1. Drag and drop this bookmarklet from my [[aPGDemoPage]] into the address bar of you browser ( Chrome, Firefox, Safari, .. ) 
 
 2. Click the bookmarklet aPG and the current plain text view in your browser is transformed into a comfortable hypertext view (provided that there are (lower-) CamelCase words [ in CodeSnippets or comments ] )  
 

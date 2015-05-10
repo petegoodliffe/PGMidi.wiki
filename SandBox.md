@@ -12,7 +12,7 @@ The lack of CamelCase support in this wiki motivates to enrich this wiki with an
 
 Reasons for donating and supplying such a bookmarklet:
 
-* Thank you to the helpful work of PGMidi
+* Thank you, dear Pete Goodliffe, for your helpful contribution of PGMidi
 * More synergies for easier connecting the multiple contributions internally and webwide that refer to PGMidi   
 
 Here is the BookMarklet aPG which we factor out to a new page [[aPG]] for 
